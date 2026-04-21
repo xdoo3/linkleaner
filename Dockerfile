@@ -1,4 +1,4 @@
-FROM rust:nightly-bookworm AS builder
+FROM rust:bookworm AS builder
 
 WORKDIR /app
 

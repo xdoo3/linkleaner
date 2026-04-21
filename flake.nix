@@ -113,7 +113,7 @@
           config.Cmd = [ "${linkleaner}/bin/linkleaner" ];
         };
         packages.ghContainer = pkgs.dockerTools.buildLayeredImage {
-          name = "ghcr.io/msfjarvis/linkleaner";
+          name = "ghcr.io/xdoo3/linkleaner";
           tag = "latest";
           created = "now";
           config.Cmd = [ "${linkleaner}/bin/linkleaner" ];
